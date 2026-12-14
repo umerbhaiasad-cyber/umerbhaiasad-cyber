@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Muhammad Umer 👋
 
-<!--
-**umerbhaiasad-cyber/umerbhaiasad-cyber** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Front-End Developer**
 
-Here are some ideas to get you started:
+I am a student from Karachi, Pakistan.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I am learning
+
+- Cybersecurity and networking
+- Linux
+- Python
+
+## What I am building
+
+- [SAMMI](https://github.com/umerbhaiasad-cyber/SAMMI): a personal AI voice assistant for Windows 11, written in Python with help from AI coding tools.
+ 
+## My goal
+ 
+To build a career in cybersecurity.
